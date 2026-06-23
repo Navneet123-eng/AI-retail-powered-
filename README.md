@@ -1,1 +1,2 @@
-# AI-retail-powered-
+# AI-retail-powered demand forcasting
+data-sample superstore
